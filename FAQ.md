@@ -1,3 +1,18 @@
+Quick menu:
+* [If bot gets kicked/banned do I lose all my data?](#if-bot-gets-kickedbanned-do-i-lose-all-my-data)
+* [What happens if I delete a role or remove it manually from a member?](#what-happens-if-i-delete-a-role-or-remove-it-manually-from-a-member)
+* [What is the precision of role expiration?](#what-is-the-precision-of-role-expiration)
+* [Who can view/generate guild licenses?](#who-can-viewgenerate-guild-licenses)
+* [How are licenses generated, are they unique?](#how-are-licenses-generated-are-they-unique)
+* [Can I generate licenses for roles other than default guild role?](#can-i-generate-licenses-for-roles-other-than-default-guild-role)
+* [What's the maximum for role expire time?](#whats-the-maximum-for-role-expire-time)
+* [How many stored licenses per guild?](#how-many-stored-licenses-per-guild)
+* [How many activated licenses per member?](#how-many-activated-licenses-per-member)
+* [What are the bot permissions for?](#what-are-the-bot-permissions-for)
+* [What if I deny any of those permissions when inviting the bot?](#what-if-i-deny-any-of-those-permissions-when-inviting-the-bot)
+* [Does the bot get updated? Will it affect usage?](#does-the-bot-get-updated-will-it-affect-usage)
+
+
 ### If bot gets kicked/banned do I lose all my data?
 
     All of the guild data is immediately deleted from the database.
