@@ -1,3 +1,5 @@
 Welcome to the Licensy wiki!
 
-For FAQ (Frequently Asked questions)
+For more info see:
+
+[FAQ (Frequently Asked Questions)](https://github.com/albertopoljak/Licensy/wiki/FAQ)
